@@ -101,7 +101,6 @@
   margin: 0;
   font-size: 14px;
   font-weight: 500;
-  color: #111;
 }
 
 .topbarActions {
@@ -138,16 +137,9 @@
 }
 
 .pageTitle {
-  margin: 0 0 0.25rem;
+  margin: 0;
   font-size: 18px;
   font-weight: 600;
-  color: #111;
-}
-
-.pageDesc {
-  margin: 0;
-  font-size: 13px;
-  color: #888;
 }
 
 .card {
@@ -158,9 +150,13 @@
 }
 
 .cardText {
-  margin: 0;
+  margin: 0 0 0.5rem;
   font-size: 13px;
   color: #666;
+}
+
+.cardText:last-child {
+  margin-bottom: 0;
 }
 
 .stats {
@@ -186,7 +182,6 @@
   margin: 0;
   font-size: 20px;
   font-weight: 600;
-  color: #111;
 }
 
 .subNav {
@@ -284,4 +279,50 @@
 .stateBox button:hover,
 .stateBox a:hover {
   border-color: #bbb;
+}
+
+.filterInput {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  font-size: 13px;
+  color: #111;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0.45rem 0.65rem;
+  outline: none;
+}
+
+.filterInput:focus {
+  border-color: #111;
+  background: #fff;
+}
+
+.productRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.productName {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.productPrice {
+  font-size: 13px;
+  color: #333;
+  white-space: nowrap;
+}
+
+.emptyState {
+  margin: 0;
+  padding: 1rem 0;
+  font-size: 13px;
+  color: #888;
+  text-align: center;
 }

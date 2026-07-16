@@ -1,9 +1,7 @@
-import styles from "../admin.module.css";
+import { getProducts } from "./data";
+import ProductFilter from "./ProductFilter";
 
-export default function ProductsPage() {
-  return (
-    <div className={styles.card}>
-      <p className={styles.cardText}>Product list (nested route: /admin/products).</p>
-    </div>
-  );
+export default async function ProductsPage() {
+  const products = await getProducts();
+  return <ProductFilter products={products} />;
 }

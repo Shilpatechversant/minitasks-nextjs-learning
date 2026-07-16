@@ -22,11 +22,6 @@ const sections = [
   },
 ];
 
-function isActive(pathname, href, exact) {
-  if (exact) return pathname === href;
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
-
 export default function Sidebar() {
   const pathname = usePathname();
 
@@ -39,19 +34,20 @@ export default function Sidebar() {
         {sections.map((section) => (
           <div key={section.title} className={styles.section}>
             <p className={styles.sectionTitle}>{section.title}</p>
-            {section.items.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`${styles.navLink} ${
-                  isActive(pathname, item.href, item.exact)
-                    ? styles.navLinkActive
-                    : ""
-                }`}
-              >
-                {item.label}
-              </Link>
-            ))}
+            {section.items.map(({ href, label, exact }) => {
+              const active = exact
+                ? pathname === href
+                : pathname === href || pathname.startsWith(`${href}/`);
+              return (
+                <Link
+                  key={href}
+                  href={href}
+                  className={`${styles.navLink} ${active ? styles.navLinkActive : ""}`}
+                >
+                  {label}
+                </Link>
+              );
+            })}
           </div>
         ))}
       </nav>
