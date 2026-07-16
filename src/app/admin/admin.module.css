@@ -1,0 +1,287 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #111;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #e8e8e8;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  padding: 1.25rem;
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.section {
+  padding: 0.75rem 0 0.25rem;
+}
+
+.sectionTitle {
+  margin: 0;
+  padding: 0.25rem 1.25rem;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+.navLink {
+  display: block;
+  padding: 0.45rem 1.25rem;
+  color: #666;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.navLink:hover {
+  color: #111;
+  background: #fafafa;
+}
+
+.navLinkActive {
+  color: #111;
+  font-weight: 500;
+  background: #f3f3f3;
+}
+
+.sidebarFooter {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #eee;
+}
+
+.backLink {
+  font-size: 12px;
+  color: #888;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: #111;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.topbarTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+}
+
+.topbarActions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.topbarUser {
+  font-size: 13px;
+  color: #666;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e5e5e5;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.content {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.pageHeader {
+  margin-bottom: 1.5rem;
+}
+
+.pageTitle {
+  margin: 0 0 0.25rem;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+}
+
+.pageDesc {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+.cardText {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.stat {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.statLabel {
+  margin: 0 0 0.25rem;
+  font-size: 12px;
+  color: #888;
+}
+
+.statValue {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.subNav {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #e8e8e8;
+  padding-bottom: 0.5rem;
+}
+
+.subNavLink {
+  padding: 0.35rem 0.75rem;
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.subNavLink:hover {
+  color: #111;
+  background: #f3f3f3;
+}
+
+.subNavLinkActive {
+  color: #111;
+  font-weight: 500;
+  background: #eee;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listItem {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.listItem:last-child {
+  border-bottom: none;
+}
+
+.listLink {
+  display: block;
+  padding: 0.75rem 0;
+  color: #333;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.listLink:hover {
+  color: #111;
+}
+
+.meta {
+  font-size: 12px;
+  color: #888;
+}
+
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.stateBox h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stateBox p {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.stateBox button,
+.stateBox a {
+  font-size: 13px;
+  color: #111;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0.4rem 0.75rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.stateBox button:hover,
+.stateBox a:hover {
+  border-color: #bbb;
+}
