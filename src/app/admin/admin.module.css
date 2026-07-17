@@ -114,6 +114,56 @@
   color: #666;
 }
 
+.notif {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 12px;
+  color: #444;
+  background: #f3f3f3;
+  border-radius: 999px;
+}
+
+.notifLabel {
+  font-size: 12px;
+}
+
+.notifBadge {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  background: #d33;
+  border-radius: 999px;
+}
+
+.logoutBtn {
+  padding: 0.35rem 0.7rem;
+  font-size: 12px;
+  font-weight: 500;
+  color: #444;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logoutBtn:hover {
+  color: #111;
+  border-color: #bbb;
+}
+
+.logoutBtn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
 .avatar {
   width: 32px;
   height: 32px;

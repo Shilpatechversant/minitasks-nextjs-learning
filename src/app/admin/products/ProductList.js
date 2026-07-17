@@ -13,7 +13,7 @@ export default function ProductList({ products }) {
             <div>
               <div className={styles.productName}>{p.name}</div>
               <div className={styles.meta}>
-                {p.category} · {p.status}
+                Stock: {p.stock} · {p.status}
               </div>
             </div>
             <span className={styles.productPrice}>${p.price.toFixed(2)}</span>

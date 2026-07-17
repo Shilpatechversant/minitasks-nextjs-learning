@@ -10,11 +10,7 @@ export default function ProductFilter({ products }) {
   const q = query.trim().toLowerCase();
   const filtered = !q
     ? products
-    : products.filter(
-        (p) =>
-          p.name.toLowerCase().includes(q) ||
-          p.category.toLowerCase().includes(q)
-      );
+    : products.filter((p) => p.name.toLowerCase().includes(q));
 
   return (
     <div className={styles.card}>

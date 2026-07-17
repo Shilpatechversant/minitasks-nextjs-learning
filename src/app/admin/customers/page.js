@@ -12,7 +12,10 @@ export default function CustomersPage() {
         <ul className={styles.list}>
           {customers.map((c) => (
             <li key={c.id} className={styles.listItem}>
-              <Link href={`/admin/customers/${c.id}`} className={styles.listLink}>
+              <Link
+                href={`/admin/customers/${c.id}`}
+                className={styles.listLink}
+              >
                 {c.name}
                 <div className={styles.meta}>{c.email}</div>
               </Link>
